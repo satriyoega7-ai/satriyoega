@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroDesign - Desain Instalasi Listrik Rumah</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #071321;
+        }
+
+        /* HERO */
+        .hero {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 8%;
+            background:
+                linear-gradient(90deg,
+                    rgba(2, 10, 20, 0.95) 0%,
+                    rgba(2, 10, 20, 0.85) 50%,
+                    rgba(2, 10, 20, 0.4) 100%),
+                url('background-rumah.jpg');
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-left {
+            width: 50%;
+        }
+
+        .logo h2 {
+            color: white;
+            font-size: 40px;
+        }
+
+        .logo span {
+            color: #ffc107;
+        }
+
+        .logo p {
+            color: #ddd;
+            margin-top: 5px;
+            margin-bottom: 40px;
+        }
+
+        .hero-left h1 {
+            color: white;
+            font-size: 70px;
+            line-height: 1.1;
+            text-transform: uppercase;
+        }
+
+        .highlight {
+            color: #ffc107;
+        }
+
+        .desc {
+            color: #ddd;
+            font-size: 22px;
+            margin-top: 25px;
+            margin-bottom: 35px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: #ffc107;
+            color: black;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #ffcf33;
+        }
+
+        .hero-right {
+            width: 50%;
+            text-align: right;
+        }
+
+        .hero-right img {
+            width: 100%;
+            max-width: 800px;
+        }
+
+        /* KONSULTASI */
+        .konsultasi {
+            padding: 80px 10%;
+            background: #0b1b2b;
+            color: white;
+        }
+
+        .judul-konsultasi {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .judul-konsultasi h2 {
+            font-size: 42px;
+            color: #ffc107;
+            margin-bottom: 10px;
+        }
+
+        .judul-konsultasi p {
+            color: #ddd;
+        }
+
+        .form-konsultasi {
+            max-width: 800px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .form-konsultasi input,
+        .form-konsultasi select,
+        .form-konsultasi textarea {
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .form-konsultasi textarea {
+            resize: none;
+        }
+
+        .form-konsultasi button {
+            padding: 15px;
+            background: #ffc107;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .form-konsultasi button:hover {
+            background: #ffcf33;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #06111d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:992px) {
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 50px;
+            }
+
+            .hero-left,
+            .hero-right {
+                width: 100%;
+            }
+
+            .hero-left h1 {
+                font-size: 45px;
+            }
+
+            .hero-right {
+                margin-top: 40px;
+            }
+
+            .judul-konsultasi h2 {
+                font-size: 32px;
+            }
+        }
+
+        .hero-right {
+            width: 50%;
+            position: relative;
+            height: 500px;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            max-width: 800px;
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <div class="logo">
+                <h2>ELECTRO<span>DESIGN</span></h2>
+                <p>DESAIN INSTALASI LISTRIK RUMAH</p>
+            </div>
+
+            <h1>
+                JASA PEMBUATAN <br>
+                DESAIN INSTALASI <br>
+                <span class="highlight">LISTRIK RUMAH</span>
+            </h1>
+
+            <p class="desc">
+                Desain tepat, instalasi aman, rumah nyaman dan hemat energi.
+            </p>
+
+            <a href="#kontak" class="btn">
+                Konsultasi Gratis
+            </a>
+
+        </div>
+
+        <div class="hero-right">
+            <img class="slide active" src="ChatGPT Image 23 Jun 2026, 20.12.35.png" alt="gambar 1">
+
+            <img class="slide" src="ChatGPT Image 23 Jun 2026, 21.10.39.png" alt="gambar 2">
+
+            <img class="slide" src="ChatGPT Image Jun 26, 2026, 06_41_02 PM.png" alt="gambar 3">
+        </div>
+
+    </section>
+
+    <!-- KONSULTASI -->
+    <section id="kontak" class="konsultasi">
+
+        <div class="judul-konsultasi">
+            <h2>Konsultasi Gratis</h2>
+            <p>
+                Isi formulir berikut dan kami akan segera menghubungi Anda.
+            </p>
+        </div>
+
+        <form class="form-konsultasi" action="https://formsubmit.co/satriyoega7@gmail.com" method="POST">
+
+            <input type="hidden" name="_subject" value="Konsultasi Baru ElectroDesign">
+
+            <input type="hidden" name="_captcha" value="false">
+
+            <input type="text" name="nama" placeholder="Nama Lengkap" required>
+
+            <input type="tel" name="whatsapp" placeholder="Nomor WhatsApp" required>
+
+            <input type="email" name="email" placeholder="Alamat Email">
+
+            <select name="layanan" required>
+                <option value="">Pilih Layanan</option>
+                <option>Desain Instalasi Rumah</option>
+                <option>Perhitungan Kebutuhan Daya</option>
+                <option>Gambar Kerja Instalasi</option>
+                <option>Paket Lengkap Desain Instalasi</option>
+            </select>
+
+            <textarea name="pesan" rows="5" placeholder="Jelaskan kebutuhan proyek Anda..." required></textarea>
+
+            <button type="submit">
+                Kirim Konsultasi
+            </button>
+
+        </form>
+
+        </form>
+
+    </section>
+
+    <footer>
+        © 2026 ElectroDesign | Desain Instalasi Listrik Rumah
+    </footer>
+
+    ...
+    <footer>
+        © 2026 ElectroDesign | Desain Instalasi Listrik Rumah
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+        emailjs.init("PUBLIC_KEY_ANDA");
+
+        function kirimEmail(e) {
+            e.preventDefault();
+
+            emailjs.send(
+                "SERVICE_ID",
+                "TEMPLATE_ID",
+                {
+                    nama: document.getElementById("nama").value,
+                    whatsapp: document.getElementById("wa").value,
+                    email: document.getElementById("email").value,
+                    pesan: document.getElementById("pesan").value
+                }
+            )
+                .then(function () {
+                    alert("Konsultasi berhasil dikirim!");
+                });
+        }
+    </script>
+
+    <script>
+        const slides = document.querySelectorAll(".slide");
+        let currentSlide = 0;
+
+        setInterval(() => {
+
+            slides[currentSlide].classList.remove("active");
+
+            currentSlide++;
+
+            if (currentSlide >= slides.length) {
+                currentSlide = 0;
+            }
+
+            slides[currentSlide].classList.add("active");
+
+        }, 3000);
+    </script>
+
+</body>
+
+</html>
